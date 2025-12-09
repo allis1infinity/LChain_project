@@ -1,0 +1,38 @@
+# Python
+# =================================================================
+
+# Virtual Environments (Prevent uploading thousands of dependency files)
+venv/
+env/
+.venv/
+.python-version
+
+# Byte-code and Cache
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Secrets & Config (Crucial for AI projects like LangChain)
+# =================================================================
+# NEVER commit API keys or sensitive configurations!
+# Excludes files containing API keys for OpenAI, Azure, etc.
+.env
+.env.*
+config.ini
+secrets.yaml
